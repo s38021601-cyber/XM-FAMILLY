@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#080808">
+<title>Admin Dashboard | XM FAMILLY</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="pages.css">
+</head>
+<body data-page="admin">
+<div class="page-shell"><header class="page-top"><a class="brand-mini" href="index.html"><span class="brand-mark">XM</span><span>FAMILLY</span></a><nav class="page-nav"><a href="index.html">خانه</a><a href="comments.html">Comments</a><a href="personal-channel.html">Personal Channel</a><a href="create-clan.html">Create a Clan</a><a id="adminLink" class="hidden" href="admin.html">مدیریت</a></nav><div id="memberState" class="member-state">در حال بررسی حساب...</div></header>
+<main class="page-main"><div class="eyebrow">XM / MEMBER SERVICES</div><h1>پنل مدیریت</h1><p class="page-intro">بررسی و مدیریت درخواست‌های اعضا</p>
+<section id="adminDenied" class="panel-card notice hidden">این بخش فقط برای مدیران مجاز است. <a href="index.html">بازگشت</a></section><section id="adminPanel" class="panel-card hidden"><div class="panel-title"><span>مدیریت درخواست‌ها</span><span class="muted">ADMIN ONLY</span></div><label for="requestStatus">وضعیت درخواست‌ها</label><select id="requestStatus"><option value="pending">در انتظار بررسی</option><option value="approved">تأییدشده</option><option value="rejected">ردشده</option></select><div id="adminRequests" class="comments-list">در حال بارگذاری...</div></section>
+</main><footer class="page-footer"><span>XM FAMILLY © 2026</span><a href="index.html">بازگشت به صفحه اصلی ↑</a></footer></div>
+<div class="toast" id="toast" role="status"></div><script src="pages.js" defer></script></body></html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="XM Familly — TeamSpeak 3 community server, owned by Bardia.">
+  <title>XM Familly | TeamSpeak 3 Community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glitter-loader" id="glitterLoader" aria-label="Loading XM Familly" role="status">
+    <canvas id="glitterWarpCanvas" aria-hidden="true"></canvas>
+    <div class="loader-content">
+      <div class="loader-mark">XM</div>
+      <div class="loader-name">XM <span>FAMILLY</span></div>
+      <div class="loader-caption" id="loaderCaption">ENTERING THE COMMUNITY</div>
+      <div class="loader-progress"><span id="loaderProgress"></span></div>
+    </div>
+  </div>
+  <canvas id="fluxCanvas" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <aside class="sidebar">
+    <a class="brand-mini" href="#home" aria-label="XM Familly home"><span class="brand-mark">XM</span><span>FAMILLY</span></a>
+    <div class="side-label" data-i18n="navigation">NAVIGATION</div>
+    <button class="branch-toggle" id="branchToggle" aria-expanded="true" aria-controls="sideNav"><span class="branch-toggle-icon">⌘</span><span data-i18n="navigation">NAVIGATION</span><i>−</i></button>
+    <nav id="sideNav" class="branch-menu">
+      <a class="nav-link active" href="#home" data-section="home"><i>⌂</i><span data-i18n="home">Home</span></a>
+      <a class="nav-link" href="#about" data-section="about"><i>◈</i><span data-i18n="about">About us</span></a>
+      <a class="nav-link" href="comments.html"><i>✎</i><span>Comments</span></a>
+      <a class="nav-link" href="personal-channel.html"><i>⌂</i><span>Personal Channel</span></a>
+      <a class="nav-link" href="create-clan.html"><i>♜</i><span>Create a Clan</span></a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="language-switch"><button class="lang active" data-lang="en">EN</button><span>/</span><button class="lang" data-lang="fa">FA</button></div>
+      <button class="login-side" id="openLogin"><span>↗</span><span data-i18n="login">Login / Join</span></button>
+      <small>© XM FAMILLY</small>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div class="live-status"><span class="live-dot"></span><span data-i18n="communityOnline">COMMUNITY ONLINE</span></div>
+      <div class="top-actions">
+        <button class="lang top-lang" data-lang="en">EN</button><span class="muted">/</span><button class="lang top-lang" data-lang="fa">FA</button>
+        <nav class="quick-pages"><a href="comments.html">Comments</a><a href="personal-channel.html">Personal Channel</a><a href="create-clan.html">Create a Clan</a></nav><button class="outline-btn" id="topLogin" data-i18n="memberAccess">MEMBER ACCESS ↗</button>
+      </div>
+    </header>
+
+    <section class="hero section" id="home">
+      <div class="hero-kicker"><span class="kicker-line"></span><span data-i18n="heroKicker">YOUR TEAM VOICE COMMUNITY</span></div>
+      <div class="orb-wrap" aria-label="Signal orb, click to change state" role="button" tabindex="0" id="signalControl" data-state="listening">
+        <div class="orb-halo"></div><div class="signal-orb"><div class="orb-core"></div><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div><div class="orb-scan"></div></div>
+        <span class="orb-caption" id="orbCaption" data-i18n="signal">SIGNAL ACTIVE</span>
+      </div>
+      <div class="hero-title-wrap">
+        <canvas id="particleCanvas" aria-label="Interactive particle rays: move or click" ></canvas>
+        <h1 class="hero-title">XM <span>FAMILLY</span></h1>
+      </div>
+      <div class="xm-globe-wrap" aria-label="Interactive rotating dotted globe with connection routes">
+        <canvas id="xmGlobeCanvas" role="img" aria-label="A rotating silver dotted globe with glowing connection routes"></canvas>
+      </div>
+      <p class="hero-subtitle" data-i18n="heroSub">Your voice. Your people. Your XM community.</p>
+      <p class="hero-copy" data-i18n="heroCopy">XM Familly is a TeamSpeak 3 voice community for conversation, friendship, and gaming together. Owned by Bardia.</p>
+      <div class="hero-buttons">
+        <a class="primary-btn" href="#about" data-i18n="explore">EXPLORE THE COMMUNITY <b>↗</b></a>
+        <button class="ghost-btn" id="copyTs" data-i18n="copyIp">COPY TEAMSPEAK ADDRESS</button>
+      </div>
+      <div class="hero-foot"><span>01 — 02</span><span class="scroll-hint" data-i18n="scroll">SCROLL TO DISCOVER ↓</span><span>EST. XM</span></div>
+    </section>
+
+    <section class="section content-section" id="about">
+      <div class="section-head"><div><div class="eyebrow">01 / <span data-i18n="whoWeAre">WHO WE ARE</span></div><h2 data-i18n="aboutTitle">MORE THAN A SERVER.</h2></div><p data-i18n="aboutText">XM Familly brings gamers together in one place: voice, competition, friendship, and unforgettable sessions.</p></div>
+      <div class="about-grid">
+        <article class="feature-card large-card"><span class="card-index">01</span><div class="feature-icon">◉</div><h3 data-i18n="voiceTitle">A PLACE TO CONNECT.</h3><p data-i18n="voiceText">Join the XM Familly TeamSpeak 3 server to talk, meet people, and spend time together.</p></article>
+        <article class="feature-card"><span class="card-index">02</span><div class="feature-icon">⌁</div><h3 data-i18n="competeTitle">VOICE CHANNELS</h3><p data-i18n="competeText">Connect through voice rooms for gaming sessions, casual chats, and group conversations.</p></article>
+        <article class="feature-card"><span class="card-index">03</span><div class="feature-icon">✧</div><h3 data-i18n="riseTitle">SERVER OWNER</h3><p data-i18n="riseText">XM Familly is owned and managed by Bardia.</p></article>
+      </div>
+    </section>
+
+    <section class="join-section section" id="join">
+      <div class="eyebrow">02 / XM FAMILLY</div><h2 data-i18n="joinTitle">YOUR SQUAD IS WAITING.</h2><p data-i18n="joinText">Jump into TeamSpeak and become part of the family.</p>
+      <div class="join-actions"><button class="primary-btn" id="copyTs2" data-i18n="copyAddress">COPY SERVER ADDRESS ↗</button><button class="ghost-btn" id="openLogin2" data-i18n="createProfile">CREATE YOUR PROFILE</button></div>
+      <div class="server-address"><span data-i18n="serverAddress">TEAMSPEAK ADDRESS</span><code id="tsAddress">5.57.32.182:8472</code></div>
+    </section>
+    <footer><span>XM FAMILLY © 2026</span><span data-i18n="footerLine">BUILT FOR THE SQUAD. POWERED BY COMMUNITY.</span><a href="#home" data-i18n="backHome">BACK TO TOP ↑</a></footer>
+  </main>
+
+  <button class="sling-button" id="backTop" aria-label="Pull and release to return to top"><span class="sling-arrow">↑</span><small data-i18n="backTop">PULL TO TOP</small><i class="sling-track"></i></button>
+
+  <div class="modal" id="loginModal" aria-hidden="true">
+    <div class="modal-backdrop" id="closeBackdrop"></div>
+    <div class="modal-panel"><button class="modal-close" id="closeLogin">×</button><div class="eyebrow">XM / MEMBER AREA</div><h2 data-i18n="welcomeBack">WELCOME BACK.</h2><p data-i18n="loginHint">Sign in or create your XM member profile.</p>
+      <div class="modal-tabs"><button class="modal-tab active" data-tab="login" data-i18n="loginTab">LOGIN</button><button class="modal-tab" data-tab="register" data-i18n="registerTab">CREATE ACCOUNT</button></div>
+      <form id="memberForm"><label data-i18n="username">USERNAME</label><input id="username" autocomplete="username" required minlength="3" placeholder="Your username"><label data-i18n="password">PASSWORD</label><input id="password" type="password" autocomplete="current-password" required minlength="8" placeholder="••••••••"><button class="primary-btn form-submit" type="submit" data-i18n="continue">CONTINUE ↗</button></form>
+      <div class="demo-warning" data-i18n="authWarning">حساب‌ها از طریق سرور امن مدیریت می‌شوند.</div>
+      <div id="formMessage" class="form-message" role="status"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="loader.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
